@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+.venv/
+venv/
+*.log
+.jaros-data/
+config.json
+*-creds.json
+gcp-creds.json
+.env

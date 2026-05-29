@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jaros-host-runner"
+version = "0.1.0"
+description = "File-system host command runner companion for the Jaros OS."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+jaros-host-runner = "jaros_host_runner.runner:main"
+
+[tool.setuptools]
+packages = ["jaros_host_runner"]

@@ -1,0 +1,10 @@
+{
+  "data_dir": ".jaros-data",
+  "poll_seconds": 0.5,
+  "use_shell": false,
+  "allowlist": [
+    "git",
+    "pytest",
+    "python"
+  ]
+}

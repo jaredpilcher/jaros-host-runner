@@ -1,0 +1,2 @@
+# jaros-host-runner depends only on the Python standard library.
+# (Listed here for convention; nothing to install for the core runner.)
